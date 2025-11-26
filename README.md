@@ -378,6 +378,13 @@ Deal ends: 3rd December
 Requires BREAKDEV RED red team community membership. Apply [here](https://red.breakdev.org/join) \
 Deal ends: 1st December
 
+**Crawlbase CyberWeek** – Web scraping, crawling, proxy management, and data extraction tools for developers and automation teams. \
+[https://crawlbase.com/signup?utm_source=Github&utm_campaign=cyberweek_2025](https://crawlbase.com/signup?utm_source=Github&utm_campaign=cyberweek_2025) \
+15 Percent discount on all Crawlbase products for new users with code **CRAWL15**. \
+Includes: Crawling API, Crawler, Smart AI Proxy, Cloud Storage, and LinkedIn Scraper. \
+Deal ends: 2nd December 2025
+
+
 ## Services:
 
 **DarkWebSonar** -  Save 30% on Basic and Pro plans (monthly & Yearly)  \
